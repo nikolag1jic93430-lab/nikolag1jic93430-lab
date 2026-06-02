@@ -4,7 +4,7 @@ Je suis actuellement en formation **Développeur Web & Web Mobile Fullstack**. J
 
 ### 🛠️ Mes Compétences (En cours d'apprentissage)
 * **Frontend:** HTML, CSS, JavaScript (React...)
-* **Backend:** Node.js, Express, PHP... *(à adapter selon ta formation)*
+* **Backend:** Node.js, Express, PHP... 
 * **Base de données:** SQL, MongoDB...
 * **Outils:** Git, GitHub, VS Code
 
